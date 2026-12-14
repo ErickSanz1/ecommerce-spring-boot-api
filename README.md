@@ -53,7 +53,7 @@ El proyecto sigue una arquitectura en capas para garantizar bajo acoplamiento y 
 | DELETE | `/api/v1/pedidos/{id}` | Elimina un pedido |
 
 ## 🚀 Cómo ejecutar el proyecto
-1.  Clona el repositorio: `git clone https://github.com/ErickSanz1/ecommerce-api.git`
+1.  Clona el repositorio: `git clone https://github.com/ErickSanz1/ecommerce-spring-boot-api.git`
 2.  Crea una base de datos en MySQL llamada `ecommerce`.
 3.  Configura tus credenciales de MySQL en el archivo `src/main/resources/application.properties`.
 4.  Ejecuta la aplicación con Maven: `mvn spring-boot:run`
